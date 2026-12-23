@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+    <script>
+class User {
+    constructor(name, email) {
+        this.name = name;
+        this.email = email;
+    }
+
+    login() {
+        console.log(this.name + " logged in successfully");
+    }
+}
+class Student extends User {
+    constructor(name, email, rollNo) {
+        super(name, email);
+        this.rollNo = rollNo;
+    }
+    registerEvent() {
+        console.log(this.name + " registered for an event");
+    }
+}
+class Organizer extends User {
+    constructor(name, email, department) {
+        super(name, email);
+        this.department = department;
+    }
+    createEvent() {
+        console.log(this.name + " created an event");
+    }
+}
+let s1 = new Student("Mani", "mani@gmail.com", 101);
+let o1 = new Organizer("Rahul", "rahul@gmail.com", "CSE");
+console.log("Student Details");
+console.log(s1.name);
+console.log(s1.email);
+console.log(s1.rollNo);
+s1.login();
+s1.registerEvent();
+console.log("\nOrganizer Details");
+console.log(o1.name);
+console.log(o1.email);
+console.log(o1.department);
+o1.login();
+o1.createEvent();
+</script>
+</html>
